@@ -1,0 +1,141 @@
+.gov-impeachment-box {
+  display: grid;
+  gap: 10px;
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid #dfd3f4;
+  background: #faf8fe;
+}
+
+.gov-impeachment-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.gov-impeachment-head h3 {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 14px;
+  font-weight: 760;
+  color: var(--color-primary);
+}
+
+.gov-neutral-badge {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--purple-bg);
+  color: var(--purple-fg);
+}
+
+.gov-impeachment-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+
+.gov-imp-stat {
+  padding: 8px 10px;
+  border-radius: 7px;
+  background: var(--color-surface);
+  border: 1px solid #e7dff5;
+  display: grid;
+  gap: 2px;
+}
+
+.gov-imp-stat span {
+  font-size: 11px;
+  color: var(--color-muted);
+}
+
+.gov-imp-stat strong {
+  font-size: 16px;
+  font-weight: 780;
+  color: var(--color-primary);
+  font-variant-numeric: tabular-nums;
+}
+
+.gov-impeachment-note {
+  font-size: 12px;
+  color: var(--color-muted);
+  word-break: keep-all;
+}
+
+.gov-details {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  font-size: 12px;
+  color: var(--color-muted);
+}
+
+.gov-details summary {
+  cursor: pointer;
+  width: fit-content;
+  color: var(--color-accent);
+  font-weight: 650;
+}
+
+.gov-compare-wrap {
+  margin-top: 10px;
+  overflow-x: auto;
+}
+
+.gov-compare-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.gov-compare-table th,
+.gov-compare-table td {
+  text-align: left;
+  padding: 7px 8px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.gov-compare-table th {
+  font-weight: 700;
+  color: var(--color-primary);
+  background: var(--soft);
+  white-space: nowrap;
+}
+
+.gov-compare-table td {
+  color: var(--color-text);
+  font-variant-numeric: tabular-nums;
+}
+
+.gov-foot-notes {
+  margin-top: 10px;
+  display: grid;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--color-muted);
+  word-break: keep-all;
+}
+
+.gov-skeleton-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: 12px;
+}
+
+.gov-skeleton-card {
+  min-height: 148px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: repeating-linear-gradient(110deg, var(--color-surface), var(--soft) 200px);
+}
+
+@media (min-width: 640px) {
+  .gov-section {
+    padding: 20px 22px;
+  }
+}

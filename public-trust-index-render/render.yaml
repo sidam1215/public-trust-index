@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: public-trust-index
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: KOREACONNECT_API_USER_KEY_ID
+        sync: false
