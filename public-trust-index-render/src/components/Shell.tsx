@@ -69,9 +69,9 @@ export function Hero({ onGuide }: { onGuide: () => void }) {
     <div className="hero-content">
       <div className="hero-label"><span /> 공공 데이터 리포트</div>
       <h1 id="hero-title">청렴 지표 대시보드</h1>
-      <p>국정 운영과 예산 감시 지표를 살펴보고, 의원별 청렴도와 공약 이행을 비교해 보세요.</p>
+      <p>실제 국회의원 공개 정보를 검색하고, 별도의 가상 지표 예시를 살펴보세요.</p>
       <div className="hero-links">
-        <a href="#person-name-search"><Search size={15} aria-hidden="true" /> 의원 이름 검색</a>
+        <a href="#real-member-search"><Search size={15} aria-hidden="true" /> 실제 의원 이름 검색</a>
         <a href="#methodology" onClick={onGuide}>지표 산정 기준 보기 <ArrowUpRight size={15} /></a>
         <a href="#law-terms"><BookOpen size={15} aria-hidden="true" /> 법령용어 검색</a>
       </div>

@@ -5,6 +5,7 @@ import { FilterPanel } from './components/Filters'
 import { People, Stats } from './components/People'
 import { Detail, Methodology } from './components/Details'
 import Governance from './components/Governance'
+import AssemblyMembers from './components/AssemblyMembers'
 import LawTerms from './components/LawTerms'
 import { emptyFilters, filterPeople, useDashboard } from './lib/dashboard'
 import './index.css'
@@ -34,8 +35,9 @@ export default function App() {
     <Header active={active} onNavigate={setActive} />
     <main id="dashboard" className="frame main-frame">
       <Hero onGuide={() => setActive('methodology')} />
+      <AssemblyMembers />
       <div className="notice"><Info size={18} />
-        <p><strong>데모 데이터 안내</strong><span>이 화면의 인물, 정당, 지표는 모두 가상의 예시이며 실제 평가와 무관합니다.</span></p>
+        <p><strong>데모 데이터 안내</strong><span>아래 데모 영역의 인물, 정당, 지표는 가상의 예시이며 위 실제 의원 검색과 무관합니다.</span></p>
       </div>
       {status === 'error' && <div className="notice error-notice" role="alert"><CircleAlert size={18} />
         <p>{data ? '새 데이터를 확인하지 못해 마지막 조회 결과를 표시합니다.' : '데이터를 불러오지 못했습니다.'}</p>
