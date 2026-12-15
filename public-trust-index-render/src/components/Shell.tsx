@@ -1,4 +1,4 @@
-import { ArrowUpRight, BarChart3, BookOpen, Info, LayoutDashboard, Scale, Search, ShieldCheck } from 'lucide-react'
+import { ArrowUpRight, BookOpen, Info, LayoutDashboard, Search, ShieldCheck } from 'lucide-react'
 import './shell.css'
 export type Section = 'dashboard' | 'governance' | 'trends' | 'methodology'
 export function Header({ active, onNavigate }: { active: Section; onNavigate: (section: Section) => void }) {
@@ -12,17 +12,11 @@ export function Header({ active, onNavigate }: { active: Section; onNavigate: (s
         <a href="#dashboard" className={active === 'dashboard' ? 'active' : undefined}
           aria-current={active === 'dashboard' ? 'location' : undefined}
           onClick={() => onNavigate('dashboard')}><LayoutDashboard size={16} />대시보드</a>
-        <a href="#governance" className={active === 'governance' ? 'active' : undefined}
-          aria-current={active === 'governance' ? 'location' : undefined}
-          onClick={() => onNavigate('governance')}><Scale size={16} />국정 운영</a>
-        <a href="#trends" className={active === 'trends' ? 'active' : undefined}
-          aria-current={active === 'trends' ? 'location' : undefined}
-          onClick={() => onNavigate('trends')}><BarChart3 size={17} />지표 추이</a>
         <a href="#methodology" className={active === 'methodology' ? 'active' : undefined}
           aria-current={active === 'methodology' ? 'location' : undefined}
-          onClick={() => onNavigate('methodology')}><Info size={16} />산정 기준</a>
+          onClick={() => onNavigate('methodology')}><Info size={16} />자료 출처</a>
       </nav>
-      <span className="demo-tag"><i /> 공개정보 · 별도 데모</span>
+      <span className="demo-tag"><i /> 공식 공개정보</span>
     </div>
   </header>
 }
@@ -72,7 +66,7 @@ export function Hero({ onGuide }: { onGuide: () => void }) {
       <p>실제 공직자 공개 정보를 검색하고 공식 의정활동 기록을 확인하세요.</p>
       <div className="hero-links">
         <a href="#real-member-search"><Search size={15} aria-hidden="true" /> 공직자 이름 검색</a>
-        <a href="#methodology" onClick={onGuide}>지표 산정 기준 보기 <ArrowUpRight size={15} /></a>
+        <a href="#methodology" onClick={onGuide}>자료 출처 보기 <ArrowUpRight size={15} /></a>
         <a href="#law-terms"><BookOpen size={15} aria-hidden="true" /> 법령용어 검색</a>
       </div>
     </div>
