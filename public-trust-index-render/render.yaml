@@ -3,8 +3,8 @@ services:
     name: public-trust-index
     runtime: docker
     plan: free
-    dockerfilePath: ./Dockerfile
-    dockerContext: .
+    dockerfilePath: ./public-trust-index-render/Dockerfile
+    dockerContext: ./public-trust-index-render
     envVars:
       - key: KOREACONNECT_API_USER_KEY_ID
         sync: false
