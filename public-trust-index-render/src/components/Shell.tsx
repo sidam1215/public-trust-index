@@ -22,7 +22,7 @@ export function Header({ active, onNavigate }: { active: Section; onNavigate: (s
           aria-current={active === 'methodology' ? 'location' : undefined}
           onClick={() => onNavigate('methodology')}><Info size={16} />산정 기준</a>
       </nav>
-      <span className="demo-tag"><i /> 데모 데이터</span>
+      <span className="demo-tag"><i /> 공개정보 · 별도 데모</span>
     </div>
   </header>
 }
@@ -69,9 +69,9 @@ export function Hero({ onGuide }: { onGuide: () => void }) {
     <div className="hero-content">
       <div className="hero-label"><span /> 공공 데이터 리포트</div>
       <h1 id="hero-title">청렴 지표 대시보드</h1>
-      <p>실제 국회의원 공개 정보를 검색하고, 별도의 가상 지표 예시를 살펴보세요.</p>
+      <p>실제 공직자 공개 정보를 검색하고 공식 의정활동 기록을 확인하세요.</p>
       <div className="hero-links">
-        <a href="#real-member-search"><Search size={15} aria-hidden="true" /> 실제 의원 이름 검색</a>
+        <a href="#real-member-search"><Search size={15} aria-hidden="true" /> 공직자 이름 검색</a>
         <a href="#methodology" onClick={onGuide}>지표 산정 기준 보기 <ArrowUpRight size={15} /></a>
         <a href="#law-terms"><BookOpen size={15} aria-hidden="true" /> 법령용어 검색</a>
       </div>
