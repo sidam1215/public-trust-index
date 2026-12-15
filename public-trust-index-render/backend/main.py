@@ -12,12 +12,14 @@ from fastapi.staticfiles import StaticFiles
 if __package__:
     from .assembly_bills import router as assembly_bills_router
     from .assembly_members import router as assembly_members_router
+    from .member_activity import router as member_activity_router
     from .governance import init_governance, load_governance
     from .law_terms import router as law_terms_router
     from .legislative import init_legislative, legislative_record
 else:
     from assembly_bills import router as assembly_bills_router
     from assembly_members import router as assembly_members_router
+    from member_activity import router as member_activity_router
     from governance import init_governance, load_governance
     from law_terms import router as law_terms_router
     from legislative import init_legislative, legislative_record
@@ -151,6 +153,7 @@ app = FastAPI()
 app.include_router(law_terms_router)
 app.include_router(assembly_bills_router)
 app.include_router(assembly_members_router)
+app.include_router(member_activity_router)
 init_db()
 @app.get("/api/health")
 def health():
